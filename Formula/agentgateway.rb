@@ -3,8 +3,8 @@ class Agentgateway < Formula
   homepage "https://agentgateway.dev"
   # Default (macOS) source. Upstream only publishes an Apple silicon binary, so
   # Intel is excluded below; the Linux blocks override this URL.
-  url "https://github.com/agentgateway/agentgateway/releases/download/v1.7.0/agentgateway-darwin-arm64"
-  sha256 "34bfc961d0e459d0f89103100e61730d4b5d8e2151c851d33cd034a126eb2bfe"
+  url "https://github.com/agentgateway/agentgateway/releases/download/v1.8.0/agentgateway-darwin-arm64"
+  sha256 "06e7baa793d07482e97e17baa225595b2f2880374ad28275d0955b2f84ece17b"
   license "Apache-2.0"
 
   on_macos do
@@ -13,12 +13,12 @@ class Agentgateway < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/agentgateway/agentgateway/releases/download/v1.7.0/agentgateway-linux-amd64"
-      sha256 "1b2fc01a2de29ca113bbb6258b5cae7b1eb3c724071c09d687a449132f2f42f8"
+      url "https://github.com/agentgateway/agentgateway/releases/download/v1.8.0/agentgateway-linux-amd64"
+      sha256 "9f10f53a1b376a67bdcd9cd7b0457d26efc6f0abd8cc108b8082baa696dd640e"
     end
     on_arm do
-      url "https://github.com/agentgateway/agentgateway/releases/download/v1.7.0/agentgateway-linux-arm64"
-      sha256 "85724a15dc9f5179fb6e2fd85b0ba2d4fea56dd289abb8bf8fefadc3bea8b89e"
+      url "https://github.com/agentgateway/agentgateway/releases/download/v1.8.0/agentgateway-linux-arm64"
+      sha256 "a797d8d74f7536ba93b3622208e4e868f792f35999c9e1fa7ca4af09fab91e42"
     end
   end
 
