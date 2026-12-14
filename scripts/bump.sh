@@ -2,6 +2,7 @@
 # Rewrite Formula/agentgateway.rb for a given agentgateway release.
 # Usage: scripts/bump.sh [vX.Y.Z]   (defaults to the latest GitHub release)
 set -euo pipefail
+shopt -s inherit_errexit 2>/dev/null || true # bash >= 4.4; absent in macOS system bash
 
 REPO="agentgateway/agentgateway"
 FORMULA="$(cd "$(dirname "$0")/.." && pwd)/Formula/agentgateway.rb"
